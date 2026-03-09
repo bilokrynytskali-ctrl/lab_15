@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  padding: 30px 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.hint {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.task {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.task h2 {
+  font-size: 16px;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.task p {
+  font-size: 14px;
+  color: #475569;
+}
+
+.countdown {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.countdown-block {
+  text-align: center;
+  min-width: 80px;
+}
+
+.countdown-number {
+  background: #4db8ff;
+  color: #fff;
+  font-size: 48px;
+  font-weight: bold;
+  padding: 16px 20px;
+  border-radius: 4px;
+  min-width: 80px;
+}
+
+.countdown-label {
+  font-size: 16px;
+  color: #475569;
+  margin-top: 8px;
+}
